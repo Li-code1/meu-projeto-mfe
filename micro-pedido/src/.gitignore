@@ -1,0 +1,37 @@
+# Dependências
+node_modules/
+jspm_packages/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Builds e Distribuição
+dist/
+build/
+
+# Cache do Webpack e Ferramentas
+.webpack/
+.cache/
+.parcel-cache
+.eslintcache
+
+# Ambiente e Segredos
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDEs e Editores
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Logs de erro do Node
+logs
+*.log
+npm-debug.log*

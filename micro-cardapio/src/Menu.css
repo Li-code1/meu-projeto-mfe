@@ -1,0 +1,29 @@
+.cardapio-container { 
+  border: 2px solid #222222; 
+  padding: 20px; 
+  border-radius: 8px; 
+  background-color: #ffffff; /* Fundo branco puro */
+  color: #1a1a1a; /* Texto escuro para alto contraste */
+}
+
+.prato-item { 
+  border-bottom: 1px solid #767676; 
+  padding: 15px 0; 
+}
+
+.prato-item p {
+  color: #444444; /* Cinza escuro para leitura clara */
+}
+
+.title {
+  color: #b71c1c; /* Vermelho escuro com bom contraste no branco */
+}
+
+button { 
+  background-color: #000000; /* Botão preto */
+  color: #ffffff; /* Texto branco */
+  border: none; 
+  padding: 10px 15px; 
+  cursor: pointer; 
+  font-weight: bold; 
+}

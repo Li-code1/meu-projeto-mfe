@@ -1,0 +1,94 @@
+.pedido-container {
+  border: 2px solid #e0e0e0;
+  padding: 20px;
+  border-radius: 12px;
+  background-color: #ffffff;
+  min-width: 300px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.title-pedido {
+  color: #2d3436;
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+  border-bottom: 2px solid #fab1a0;
+  padding-bottom: 10px;
+  text-align: center;
+}
+.item-texto {
+  display: flex;
+  flex-direction: column; /* Faz o nome ficar em cima e a descrição embaixo */
+  max-width: 80%;
+}
+
+.item-nome {
+  font-weight: bold;
+  color: #2d3436;
+}
+
+.item-desc {
+  color: #636e72;
+  font-size: 0.85rem;
+  line-height: 1.2;
+}
+
+.item-pedido {
+  align-items: flex-start; /* Alinha o botão no topo caso a descrição seja longa */
+}
+.lista-pedido {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.item-pedido {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  border-left: 4px solid #ff7675;
+  transition: transform 0.2s;
+}
+
+.item-pedido:hover {
+  transform: translateX(5px);
+}
+
+.item-pedido span {
+  font-weight: 500;
+  color: #2d3436;
+}
+
+.btn-excluir {
+  background-color: #ff4d4d;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  width: 28px;
+  height: 28px;
+  cursor: pointer;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+}
+
+.btn-excluir:hover {
+  background-color: #d63031;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.btn-excluir:active {
+  transform: scale(0.9);
+}
+
+.carrinho-vazio {
+  text-align: center;
+  color: #b2bec3;
+  font-style: italic;
+  padding: 20px 0;
+}
